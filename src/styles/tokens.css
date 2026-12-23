@@ -1,0 +1,70 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page: the dark of closed eyes */
+  --paper: #121514; /* soot: the page */
+  --raised: #1c2422; /* wet green-black */
+  --ink: #e6ecea; /* headings on soot */
+  --soft: #c9d2cf; /* mist: reading text */
+  --muted: #93a39d; /* small text: 6:1 or more on soot and on wet green-black */
+  --line: #33403c;
+  --soot: #121514;
+  --mist: #c9d2cf;
+  --mist-soft: #33403c; /* reading text on mist: 6.7:1 */
+  --danger: #f0907f;
+
+  --accent: #d2b48c; /* hinoki */
+  --on-accent: #121514;
+  --accent-ink: #604a27;
+  --accent-light: #d2b48c;
+
+  /* Type */
+  --font-display: 'Shippori Mincho', 'Ma', 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
+  --font-text: 'Zen Kaku Gothic New', 'Hiragino Sans', system-ui, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 4.2vw, 5rem);
+  --fall: clamp(11rem, 30vh, 20rem); /* how far the thread falls between two photographs */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--raised);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: #9dada7;
+  --bk-line: #364541;
+  --bk-line-strong: #748780; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--soot);
+  --bk-wash: color-mix(in srgb, var(--accent) 12%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-light);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--bk-bg);
+  --bk-head-ink: var(--bk-ink);
+  --bk-head-line: var(--bk-line);
+  --bk-summary-bg: var(--soot);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: var(--bk-line);
+  --bk-veil: rgb(8 10 9 / 0.78);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: 0;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The demo's bar lies along the bottom of the window: the first screen ends above it. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }

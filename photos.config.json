@@ -1,0 +1,19 @@
+{
+  "photos": [
+    { "name": "hero", "master": "hero", "ratio": "2688:1520", "width": 2400, "widths": [1000, 1400, 1800, 2400], "quality": 50 },
+    { "name": "hero-tall", "master": "hero-tall", "ratio": "1520:2688", "width": 1170, "widths": [480, 780, 1170], "quality": 48 },
+    { "name": "corridor", "master": "corridor", "ratio": "4:5", "width": 1300, "widths": [500, 900, 1300], "quality": 50 },
+    { "name": "comb", "master": "comb", "ratio": "3:2", "width": 1600, "widths": [600, 1000, 1600], "quality": 50 },
+    { "name": "strands", "master": "strands", "ratio": "2688:1520", "width": 2200, "widths": [800, 1400, 2200], "quality": 48 },
+    { "name": "temples", "master": "temples", "ratio": "3:4", "width": 1300, "widths": [500, 900, 1300], "quality": 50 },
+    { "name": "tea", "master": "tea", "ratio": "4:5", "width": 1000, "widths": [400, 700, 1000], "quality": 50 },
+    { "name": "hinoki-dry", "master": "hinoki-dry", "ratio": "2688:1520", "width": 2000, "widths": [1000, 2000], "quality": 46 },
+    { "name": "hinoki-wet", "master": "hinoki-wet", "ratio": "2688:1520", "width": 2000, "widths": [1000, 2000], "quality": 46 },
+    { "name": "parting", "master": "parting", "ratio": "2688:1520", "width": 2200, "widths": [800, 1400, 2200], "quality": 48 },
+    { "name": "shelf", "master": "shelf", "ratio": "2688:1520", "width": 2000, "widths": [800, 1300, 2000], "quality": 50 },
+    { "name": "room", "master": "room", "ratio": "2688:1520", "width": 2200, "widths": [800, 1400, 2200], "quality": 50 },
+    { "name": "noren", "master": "noren", "ratio": "3:2", "width": 1800, "widths": [700, 1200, 1800], "quality": 48 },
+    { "name": "basin", "master": "basin", "ratio": "2688:1520", "width": 2200, "widths": [800, 1400, 2200], "quality": 50 },
+    { "name": "thread", "master": "thread", "ratio": "9:16", "width": 900, "widths": [500, 900], "quality": 50 }
+  ]
+}
